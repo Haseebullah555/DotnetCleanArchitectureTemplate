@@ -97,7 +97,7 @@ Installation Steps
 
 Clone the repository
 
-git clone https://github.com/your-username/your-repo-name.git
+git clone git@github.com:Haseebullah555/DotnetCleanArchitectureTemplate.git
 
 
 Update Database Connection
