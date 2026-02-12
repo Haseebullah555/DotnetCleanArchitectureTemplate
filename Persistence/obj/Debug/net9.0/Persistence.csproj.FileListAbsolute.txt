@@ -1,0 +1,53 @@
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Persistence.deps.json
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Persistence.dll
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Persistence.pdb
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Application.dll
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Domain.dll
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Application.pdb
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\bin\Debug\net9.0\Domain.pdb
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.csproj.AssemblyReference.cache
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfoInputs.cache
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfo.cs
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.csproj.CoreCompileInputs.cache
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.sourcelink.json
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persiste.61C28332.Up2Date
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.dll
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\refint\Persistence.dll
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.pdb
+c:\Users\Haseehullah Shirzad\Desktop\PMS\backend\Persistence\obj\Debug\net9.0\ref\Persistence.dll
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Persistence.deps.json
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Persistence.dll
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Persistence.pdb
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Application.dll
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Domain.dll
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Application.pdb
+D:\D Drive data\PMS\backend\Persistence\bin\Debug\net9.0\Domain.pdb
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.csproj.AssemblyReference.cache
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfoInputs.cache
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfo.cs
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.csproj.CoreCompileInputs.cache
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.sourcelink.json
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persiste.61C28332.Up2Date
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.dll
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\refint\Persistence.dll
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\Persistence.pdb
+D:\D Drive data\PMS\backend\Persistence\obj\Debug\net9.0\ref\Persistence.dll
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.dll
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\refint\Persistence.dll
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persistence.pdb
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Persistence.deps.json
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Persistence.dll
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Persistence.pdb
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Application.dll
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Domain.dll
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Application.pdb
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\bin\Debug\net9.0\Domain.pdb
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\Persiste.61C28332.Up2Date
+C:\Users\Administrator\Desktop\New folder\DotnetCleanArchitectureTemplate\backend\Persistence\obj\Debug\net9.0\ref\Persistence.dll
